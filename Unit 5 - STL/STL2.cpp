@@ -26,7 +26,8 @@ int main(){
     printV(v);
 
     vector<int>arr3{1,2,3,4,5}; // O(1) time complexity
-    printV(arr3);
+    //vector<int>arr4 = arr3; // O(n) time complexity because we are copying the whole vector arr3 to arr4
+    //vector<int>&arr4 = arr3; // O(1) time complexity because we are using reference variable to avoid copying of vector
 
     return 0;
 
