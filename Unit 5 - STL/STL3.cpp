@@ -59,11 +59,19 @@ int main(){
     //     cout<<endl;
     // }
 
-    vector<Student>::iterator it;
-    for(it = students.begin(); it != students.end(); it++){
-        it->show();
+    //using iterator
+    // vector<Student>::iterator it;
+    // for(it = students.begin(); it != students.end(); it++){
+    //     it->show();
+    //     cout<<endl;
+    // }
+
+    //using range-based for loop
+    for(auto &student : students){
+        student.show();
         cout<<endl;
     }
+
 
     return 0;
 }
