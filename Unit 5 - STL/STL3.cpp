@@ -53,9 +53,15 @@ int main(){
     students.push_back(Student(5, "Eve", "EE", 91.0));
 
     cout<<"Student Details:"<<endl;
-    for(int i = 0; i < students.size(); i++){
-        cout<<"Student "<<i+1<<":"<<endl;
-        students[i].show();
+    // for(int i = 0; i < students.size(); i++){
+    //     cout<<"Student "<<i+1<<":"<<endl;
+    //     students[i].show();
+    //     cout<<endl;
+    // }
+
+    vector<Student>::iterator it;
+    for(it = students.begin(); it != students.end(); it++){
+        it->show();
         cout<<endl;
     }
 
